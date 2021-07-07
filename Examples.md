@@ -59,7 +59,7 @@ Players.PlayerRemoving:Connect(function(player)
 	local response = DataStore3.PostPayload(url, apiKey, username, payload)
 end)
 ```
-# Saving Player data every 15 seconds
+# Saving Player data every 30 seconds
 ```lua
 local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);
 
@@ -76,7 +76,7 @@ local username = ""
 
 local Players = game:GetService("Players")
 
-while run do
+while true do
 	for i,v in pairs(game.Players:GetChildren()) do
 		gold = v.leaderstats.Gold.Value
 		gems = v.leaderstats.Gems.Value
@@ -84,6 +84,6 @@ while run do
 		local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..v.UserId.."';"
 		local response = DataStore3.PostPayload(url, apiKey, username, payload)
 	end
-	wait(15)
+	wait(30)
 end
 ```
