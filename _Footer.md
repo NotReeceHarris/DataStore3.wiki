@@ -1,7 +1,3 @@
-[![Star](https://img.shields.io/github/stars/NotReeceHarris/DataStore3?style=flat-square)](https://github.com/NotReeceHarris/DataStore3/stargazers)
-[![Forks](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?label=Fork&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/network/members)
-[![Watchers](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?label=Watch&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/watchers)
-
 [![Subscribers](https://img.shields.io/youtube/channel/subscribers/UC6XtKN03AnWbN60ZJ-tQhVw&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/watchers)
 
 [![Followers](https://img.shields.io/twitter/follow/techonautorg?label=Follow&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/watchers)
