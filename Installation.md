@@ -26,7 +26,6 @@ pip install -r requirements.txt --no-warn-script-location
 ```bash
 python CreateUser.py
 ```
-6. Start your DataStore3 Service by entering the following command
 ```bash
 python main.py
 ```
