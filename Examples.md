@@ -1,3 +1,39 @@
+# Creating a SQL table
+## SQL Code
+```sql
+CREATE TABLE userData(  -- Create a table called 'userData'
+    userId VARCHAR NOT NULL,  -- Make the first column in the table called 'userId' as a data type 'VARCHAR' and make it 'NOT NULL'
+    gold INT(10),  -- Make the second column in the table called 'gold' as data type 'INT' however only allow 10 digit numbers eg. 1000000000
+    wood INT(10),  -- Make the second column in the table called 'wood' as data type 'INT' however only allow 10 digit numbers eg. 1000000000
+    gems INT(10),  -- Make the second column in the table called 'gems' as data type 'INT' however only allow 10 digit numbers eg. 1000000000
+
+    PRIMARY KEY(userId)  -- Make a primary key and assign it to 'userId'
+)
+```
+## Lua code
+```Lua
+local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);
+
+-- Database hostname eg. (IPV4, URL) [DO NOT INCLUDE HTTP:// OR WWW.]
+local url = ""
+-- Key used to access database
+local apiKey = ""
+-- Database owner username (not roblox username)
+local username = ""
+
+local payload = [[
+CREATE TABLE userData(
+    userId VARCHAR NOT NULL,
+    gold INT(10),
+    wood INT(10),
+    gems INT(10)
+
+    PRIMARY KEY(userId)
+)
+]]
+local response = DataStore3.GetPayload(url, apiKey, username, payload)
+```
+
 # Adding Player to database on join
 ```lua
 local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);
