@@ -3,11 +3,11 @@
 
 ***
 
-[![Star](https://img.shields.io/github/stars/NotReeceHarris/DataStore3?color=red&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/stargazers)
-[![Forks](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?color=red&label=Fork&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/network/members)
-![GitHub issues](https://img.shields.io/github/issues/NotReeceHarris/DataStore3?color=red&style=flat-square)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/NotReeceHarris/DataStore3?color=red&style=flat-square)
-![GitHub contributors](https://img.shields.io/github/contributors/NotReeceHarris/DataStore3?color=red&style=flat-square)
+[![Star](https://img.shields.io/github/stars/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/stargazers)
+[![Forks](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?color=db2d20&label=Fork&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/network/members)
+![GitHub issues](https://img.shields.io/github/issues/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)
+![GitHub contributors](https://img.shields.io/github/contributors/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)
 
 ***
 
