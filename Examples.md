@@ -24,8 +24,8 @@ Players.PlayerAdded:Connect(function(player)  -- Player Join function
 		local payload = "SELECT * FROM userData WHERE userId = '"..player.UserId.."'"  -- Select all data from the userdata table where userId = players userid (SQL CODE) 
 		local response = DataStore3.GetPayload(url, apiKey, username, payload)  -- Send the get request to the server
 		
-		-- When getting a responce there are to parts the the table 'response.Response[a][b]' A & B a is the selector for example if a was equal to 1 you would 
-		-- get the response code (1 is success and 0 is error) if a was equal to 2 you would get the SQL response for this example (userId, Gold, Wood, Gems)
+		-- When getting a response there are two parts the table 'response.Response[a][b]' A & B a is the selector for example if a was equal to 1 you would 
+		-- get the response code (1 is success and 0 is an error) if a was equal to 2 you would get the SQL response for this example (userId, Gold, Wood, Gems)
 
 		player.leaderstats.Gold.Value = response.Response[1][2]  -- Make the leaderstat of the player equal to the usersData (Gold, 2nd column in row)
 		player.leaderstats.Gems.Value = response.Response[1][4]  -- Make the leaderstat of the player equal to the usersData (Gems, 4nd column in row)
@@ -33,30 +33,26 @@ Players.PlayerAdded:Connect(function(player)  -- Player Join function
 	end
 end)
 ```
-# Saving Player on leave
+# Save Player Data on leave
 ```lua
 local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);
 
-
-
 -- Database hostname eg. (IPV4, URL) [DO NOT INCLUDE HTTP:// OR WWW.]
 local url = ""
-
 -- Key used to access database
 local apiKey = ""
-
 -- Database owner username (not roblox username)
 local username = ""
 
 local Players = game:GetService("Players")
 
 
-Players.PlayerRemoving:Connect(function(player)
-	local gold = player.leaderstats.Gold.Value
-	local gems = player.leaderstats.Gems.Value
-	local wood = player.Inventory.Wood.Value
-	local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..player.UserId.."';"
-	local response = DataStore3.PostPayload(url, apiKey, username, payload)
+Players.PlayerRemoving:Connect(function(player)  -- Player Leave function
+	gold = player.leaderstats.Gold.Value  -- Get players leaderstat values (Gold)
+	gems = player.leaderstats.Gems.Value  -- Get players leaderstat values (Gold)
+	wood = player.Inventory.Wood.Value  -- Get players leaderstat values (Gold)
+	local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..player.UserId.."';"  -- Update userData table and set Gold, Wood, Gems where usersId = Players userId
+	local response = DataStore3.PostPayload(url, apiKey, username, payload)  -- Send the Post request to the server
 end)
 ```
 # Saving Player data every 30 seconds
