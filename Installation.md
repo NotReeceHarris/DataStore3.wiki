@@ -15,7 +15,10 @@
 > ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862524069571067904/unknown.png)
 3. Type the following commands
 ```bash
-cd server
+git clone https://github.com/NotReeceHarris/DataStore3.git
+```
+```bash
+cd DataStore3/server
 ```
 ```bash
 pip install -r requirements.txt
