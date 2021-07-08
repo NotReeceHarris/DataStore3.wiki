@@ -1,5 +1,7 @@
 ## Video Guide
-[![]()]()
+<p align="center">
+<a href="https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw"><img src="https://i.imgur.com/eRn17iu.jpg" width="500"></a>
+</p>
 
 ## Roblox
 ### Import Method
