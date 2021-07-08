@@ -11,6 +11,10 @@
 
 ***
 
+![Discord](https://img.shields.io/discord/843306462000185365?color=db2d20&style=flat-square)
+
+***
+
 
 * [Introduction](https://github.com/NotReeceHarris/DataStore3/wiki)
 * [Installation](https://github.com/NotReeceHarris/DataStore3/wiki/Installation)
