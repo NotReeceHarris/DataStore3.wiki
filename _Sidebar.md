@@ -11,7 +11,7 @@
 
 ***
 
-![Discord](https://img.shields.io/discord/843306462000185365?color=db2d20&style=flat-square)
+[![Discord](https://img.shields.io/discord/843306462000185365?color=db2d20&style=flat-square)](https://discord.gg/eNgWyuNKwq)
 
 ***
 
