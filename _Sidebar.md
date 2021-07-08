@@ -5,7 +5,7 @@
     * [Import](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#import-method)
     * [Manual](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#manual-method)
   * [Server](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#server)
-    * [Prerequisite](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#prerequisite)
+    * [Prerequisites](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#prerequisite)
     * [Setup](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#setup)
 * [Example Code](https://github.com/NotReeceHarris/DataStore3/wiki/Examples)
   * [Creating Sql table](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#creating-a-sql-table)
