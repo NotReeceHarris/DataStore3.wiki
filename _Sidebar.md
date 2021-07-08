@@ -6,8 +6,7 @@
 [![Star](https://img.shields.io/github/stars/NotReeceHarris/DataStore3?color=red&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/stargazers)
 [![Forks](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?color=red&label=Fork&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/network/members)
 [![Watchers](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?color=red&label=Watch&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/watchers)
-![GitHub](https://img.shields.io/github/license/NotReeceHarris/DataStore3?color=red&style=flat-square)
-![GitHub language count](https://img.shields.io/github/languages/count/NotReeceHarris/DataStore3?color=red&style=flat-square)
+![GitHub issues](https://img.shields.io/github/issues/NotReeceHarris/DataStore3?color=red&style=flat-square)
 
 ***
 
