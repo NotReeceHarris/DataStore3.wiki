@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://i.imgur.com/SJJCiB4.png" width="100" hight="100"> </p>
+<p align="center"> <img src="https://i.imgur.com/pch9ykm.png" width="100" hight="100"> </p>
 
 * [Installation](https://github.com/NotReeceHarris/DataStore3/wiki/Installation)
   * [Roblox](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#roblox)
