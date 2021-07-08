@@ -1,9 +1,9 @@
 ## Roblox
-### Import
+### Import Option
 1. go to [https://www.roblox.com/library/7062622838](https://www.roblox.com/library/7062622838) and click on `Get`
 2. In studio just import the model and move the content into `ServerScriptService`
 3. Enter your details into `Script` that's within the `DataStore3` model
-### Manual
+### Manual Option
 1. [Copy](https://raw.githubusercontent.com/NotReeceHarris/DataStore3/main/roblox/DataStore3Library.lua) and Paste the library code within your `ServerScriptService` as a `ModuleScript` rename the ModuleScript to `DataStore3Libary`
 2. Create a script file and copy paste the following.
 ```lua
