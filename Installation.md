@@ -5,7 +5,7 @@
 ### Import Method
 1. go to [https://www.roblox.com/library/7062622838](https://www.roblox.com/library/7062622838) and click on `Get`
 2. In studio just import the model and move the content into `ServerScriptService`
-3. Enter your details into `Script` wich is within the `DataStore3` model
+3. Enter your details into `Script` which is within the `DataStore3` model
 ### Manual Method
 1. [Copy](https://raw.githubusercontent.com/NotReeceHarris/DataStore3/main/roblox/DataStore3Library.lua) and Paste the library code within your `ServerScriptService` as a `ModuleScript` rename the ModuleScript to `DataStore3Libary`
 2. Create a script file and copy paste the following.
