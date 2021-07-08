@@ -9,10 +9,10 @@
 * [git](https://git-scm.com/)
 * [Port Foward Port 80](https://portforward.com/guides.htm)
 ## Setup
+0. Install and follow all the setup guides for the Prerequisites
 1. Create a new directory
 2. Open a terminal in that directory (if you are using windows just type cmd in the file explorer)
-> ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862523768751652895/unknown.png)
-> ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862524069571067904/unknown.png)
+> ![ ](https://i.imgur.com/unNoqLu.gif)
 3. Type the following commands
 ```bash
 git clone https://github.com/NotReeceHarris/DataStore3.git
