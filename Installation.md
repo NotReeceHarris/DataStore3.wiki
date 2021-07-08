@@ -1,9 +1,9 @@
 ## Roblox
-### Import Option
+### Import Method
 1. go to [https://www.roblox.com/library/7062622838](https://www.roblox.com/library/7062622838) and click on `Get`
 2. In studio just import the model and move the content into `ServerScriptService`
 3. Enter your details into `Script` that's within the `DataStore3` model
-### Manual Option
+### Manual Method
 1. [Copy](https://raw.githubusercontent.com/NotReeceHarris/DataStore3/main/roblox/DataStore3Library.lua) and Paste the library code within your `ServerScriptService` as a `ModuleScript` rename the ModuleScript to `DataStore3Libary`
 2. Create a script file and copy paste the following.
 ```lua
@@ -15,5 +15,39 @@ local username = ""  -- Database owner username (not roblox username)
 
 local Players = game:GetService("Players")
 ```
-Fill out the details needed above and continue to right your script below.
+Fill out the details needed above and continue to write your script below.
 ## Server
+### Prerequisite
+* [Python 3](https://www.python.org/downloads/)
+* [git](https://git-scm.com/)
+* [Port Foward Port 80](https://portforward.com/guides.htm)
+## Setup
+1. Create a new directory
+2. Open a terminal in that directory (if your using windows just type cmd in the file explorer)
+> ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862523768751652895/unknown.png)
+> ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862524069571067904/unknown.png)
+3. Type the following commands
+```bash
+cd server
+```
+```bash
+pip install -r requirements.txt
+```
+4. Configure your `config.json` file
+```py
+{
+    "ipfilter": false,             # Allow only Roblox IPs through (Disable when running in-studio)
+    "hostname": "10.0.0.1",        # Private IP (Not localhost and not public ip)
+    "port": 80,                    # Leave this as 80 unless you change your port forwarding rules
+    "debug": true                  # Runs in debug mode, Disable in production
+}
+```
+5. Create a database user by entering the following command
+```bash
+python CreateUser.py
+```
+6. Start your DataStore3 Service by entering the following command
+```bash
+python main.py
+```
+7. Head over to your dashboard, your URL should appear on the screen if not go to your browser and enter your private IP followed by the port you entered. Example 10.0.0.1:80
