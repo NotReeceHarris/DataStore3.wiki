@@ -24,9 +24,7 @@ Players.PlayerAdded:Connect(function(player)
 	else
 		local payload = "SELECT * FROM userData WHERE userId = '"..player.UserId.."'"
 		local response = DataStore3.GetPayload(url, apiKey, username, payload)
-		print(response)
-		print(response.Response)
-		
+
 		player.leaderstats.Gold.Value = response.Response[1][2]
 		player.leaderstats.Gems.Value = response.Response[1][4]
 		player.Inventory.Wood.Value = response.Response[1][3]
@@ -52,9 +50,9 @@ local Players = game:GetService("Players")
 
 
 Players.PlayerRemoving:Connect(function(player)
-	gold = player.leaderstats.Gold.Value
-	gems = player.leaderstats.Gems.Value
-	wood = player.Inventory.Wood.Value
+	local gold = player.leaderstats.Gold.Value
+	local gems = player.leaderstats.Gems.Value
+	local wood = player.Inventory.Wood.Value
 	local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..player.UserId.."';"
 	local response = DataStore3.PostPayload(url, apiKey, username, payload)
 end)
@@ -78,9 +76,9 @@ local Players = game:GetService("Players")
 
 while true do
 	for i,v in pairs(game.Players:GetChildren()) do
-		gold = v.leaderstats.Gold.Value
-		gems = v.leaderstats.Gems.Value
-		wood = v.Inventory.Wood.Value
+		local gold = v.leaderstats.Gold.Value
+		local gems = v.leaderstats.Gems.Value
+		local wood = v.Inventory.Wood.Value
 		local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..v.UserId.."';"
 		local response = DataStore3.PostPayload(url, apiKey, username, payload)
 	end
