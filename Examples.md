@@ -108,14 +108,15 @@ local username = ""
 
 local Players = game:GetService("Players")
 
-while true do
-	for i,v in pairs(game.Players:GetChildren()) do
-		local gold = v.leaderstats.Gold.Value
-		local gems = v.leaderstats.Gems.Value
-		local wood = v.Inventory.Wood.Value
-		local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..v.UserId.."';"
-		local response = DataStore3.PostPayload(url, apiKey, username, payload)
+while true do  -- Infinate Loop
+	for i,v in pairs(game.Players:GetChildren()) do  -- Get all active players in game
+		gold = v.leaderstats.Gold.Value  -- Get players Gold Value
+		gems = v.leaderstats.Gems.Value  -- Get players Gems Value
+		wood = v.Inventory.Wood.Value  -- Get players Wood Value
+		local payload = "UPDATE userData SET gold ='"..gold.."', wood ='"..wood.."', gems='"..gems.."' WHERE userId = '"..v.UserId.."';" -- Update table called userData and set gold, wood and gems where usersId = players user id
+		local response = DataStore3.PostPayload(url, apiKey, username, payload)  -- Send the Post request to the server
 	end
-	wait(30)
+	print("Saved Successfully") -- Print to server 'Saved Successfully' only developers will see this as players cant access the server console
+	wait(30)  -- Wait 30 seconds to loop again
 end
 ```
