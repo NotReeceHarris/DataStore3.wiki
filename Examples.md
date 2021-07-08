@@ -18,15 +18,15 @@ Players.PlayerAdded:Connect(function(player)  -- Player Join function
 	local response = DataStore3.GetPayload(url, apiKey, username, payload)  -- Send the post request to the server
 
 	if response.Response == nil then  -- If the responce is nil (Meaning the player isnt already in the data base)
-		local payload = "INSERT INTO userData VALUES ('"..userid.."', '0', '0', '0')" -- Add the player to the database making the first value the userId (SQL CODE)
-		local response = DataStore3.PostPayload(url, apiKey, username, payload)  - Send the post request to the server
-	else		-- If the user is in the databse
+		local payload = "INSERT INTO userData VALUES ('"..userid.."', '0', '0', '0')"  -- Add the player to the database making the first value the userId (SQL CODE)
+		local response = DataStore3.PostPayload(url, apiKey, username, payload)  -- Send the post request to the server
+	else  -- If the user is in the databse
 		local payload = "SELECT * FROM userData WHERE userId = '"..player.UserId.."'"  -- Select all data from the userdata table where userId = players userid (SQL CODE) 
 		local response = DataStore3.GetPayload(url, apiKey, username, payload)  -- Send the get request to the server
 		
 		-- When getting a responce there are to parts the the table 'response.Response[a][b]' A & B a is the selector for example if a was equal to 1 you would 
 		-- get the response code (1 is success and 0 is error) if a was equal to 2 you would get the SQL response for this example (userId, Gold, Wood, Gems)
-		
+
 		player.leaderstats.Gold.Value = response.Response[1][2]  -- Make the leaderstat of the player equal to the usersData (Gold, 2nd column in row)
 		player.leaderstats.Gems.Value = response.Response[1][4]  -- Make the leaderstat of the player equal to the usersData (Gems, 4nd column in row)
 		player.Inventory.Wood.Value = response.Response[1][3]  -- Make the leaderstat of the player equal to the usersData (Wood, 3nd column in row)
