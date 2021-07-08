@@ -17,7 +17,7 @@ local Players = game:GetService("Players")
 ```
 Fill out the details needed above and continue to write your script below.
 ## Server
-### Prerequisite
+### Prerequisites
 * [Python 3](https://www.python.org/downloads/)
 * [git](https://git-scm.com/)
 * [Port Foward Port 80](https://portforward.com/guides.htm)
