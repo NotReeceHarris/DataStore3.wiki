@@ -21,7 +21,7 @@ git clone https://github.com/NotReeceHarris/DataStore3.git
 cd DataStore3/server
 ```
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt --no-warn-script-location
 ```
 4. Configure your `config.json` file
 ```py
