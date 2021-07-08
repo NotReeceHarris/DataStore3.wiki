@@ -23,7 +23,7 @@ Fill out the details needed above and continue to write your script below.
 * [Port Foward Port 80](https://portforward.com/guides.htm)
 ## Setup
 1. Create a new directory
-2. Open a terminal in that directory (if your using windows just type cmd in the file explorer)
+2. Open a terminal in that directory (if you are using windows just type cmd in the file explorer)
 > ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862523768751652895/unknown.png)
 > ![ ](https://cdn.discordapp.com/attachments/755836966154534993/862524069571067904/unknown.png)
 3. Type the following commands
