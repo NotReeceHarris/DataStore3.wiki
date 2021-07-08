@@ -23,7 +23,7 @@ cd DataStore3/server
 ```bash
 pip install -r requirements.txt --no-warn-script-location
 ```
-4. Configure your `config.json` file
+4. Configure your `config.json` file (DO NOT COPY PASTE THIS)
 ```py
 {
     "ipfilter": false,             # Allow only Roblox IPs through (Disable when running in-studio)
