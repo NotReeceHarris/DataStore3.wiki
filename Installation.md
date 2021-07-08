@@ -29,7 +29,7 @@ pip install -r requirements.txt --no-warn-script-location
     "ipfilter": false,             # Allow only Roblox IPs through (Disable when running in-studio)
     "hostname": "10.0.0.1",        # Private IP (Not localhost and not public ip)
     "port": 80,                    # Leave this as 80 unless you change your port forwarding rules
-    "debug": true                  # Runs in debug mode, Disable in production
+    "debug": false                 # Runs in debug mode, Disable in production
 }
 ```
 5. Create a database user by entering the following command
