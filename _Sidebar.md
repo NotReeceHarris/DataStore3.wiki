@@ -7,3 +7,7 @@
   * [Server](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#server)
     * [Prerequisite](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#prerequisite)
     * [Setup](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#setup)
+* [Example Code](https://github.com/NotReeceHarris/DataStore3/wiki/Examples)
+  * [Adding players to database on join](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#adding-player-to-database-on-join)
+  * [Saving Player data on leave](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#saving-player-on-leave)
+  * [Auto Saving ever 30 seconds](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#saving-player-data-every-30-seconds)
