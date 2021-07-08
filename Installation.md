@@ -4,10 +4,6 @@
 </p>
 
 ## Server
-### Prerequisites
-* [Python 3](https://www.python.org/downloads/)
-* [git](https://git-scm.com/)
-* [Port Foward Port 80](https://portforward.com/guides.htm)
 ## Setup
 
 ## Roblox
