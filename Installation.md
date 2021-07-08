@@ -23,16 +23,6 @@ cd DataStore3/server
 ```bash
 pip install -r requirements.txt --no-warn-script-location
 ```
-4. Configure your `config.json` file (DO NOT COPY PASTE THIS, OPEN THE FILE WITHIN DataStore3/server)
-```py
-{
-    "ipfilter": false,             # Allow only Roblox IPs through (Disable when running in-studio)
-    "hostname": "10.0.0.1",        # Private IP (Not localhost and not public ip)
-    "port": 80,                    # Leave this as 80 unless you change your port forwarding rules
-    "debug": false                 # Runs in debug mode, Disable in production
-}
-```
-5. Create a database user by entering the following command
 ```bash
 python CreateUser.py
 ```
