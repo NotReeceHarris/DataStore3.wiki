@@ -1,10 +1,10 @@
 <p align="center"> <img src="https://i.imgur.com/pch9ykm.png" width="100" hight="100"> </p>
-<br>
+
+***
 
 [![Star](https://img.shields.io/github/stars/NotReeceHarris/DataStore3?style=flat-square)](https://github.com/NotReeceHarris/DataStore3/stargazers)
 [![Forks](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?label=Fork&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/network/members)
 [![Watchers](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?label=Watch&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/watchers)
-
 
 ***
 
