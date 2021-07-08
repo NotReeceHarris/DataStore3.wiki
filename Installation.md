@@ -4,7 +4,7 @@
 </p>
 
 ## Server
-## Setup
+We made automated files. Had over to the [Release](https://github.com/NotReeceHarris/DataStore3/releases/tag/v1.0.0) files and download either the Linux or Windows and run it.
 
 ## Roblox
 ### Import Method
