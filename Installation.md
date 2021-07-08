@@ -8,7 +8,7 @@ We made automated files. Had over to the [Release](https://github.com/NotReeceHa
 
 ## Roblox
 ### Import Method
-1. go to [https://www.roblox.com/library/7062622838](https://www.roblox.com/library/7062622838) and click on `Get`
+1. go to [https://www.roblox.com/library/7066861755/](https://www.roblox.com/library/7062622838) and click on `Get`
 2. In studio just import the model and move the content into `ServerScriptService`
 3. Enter your details into `Script` which is within the `DataStore3` model
 ### Manual Method
