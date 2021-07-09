@@ -3,24 +3,66 @@
 <a href="https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw"><img src="https://i.imgur.com/jZ3g5Df.jpg" width="500"></a>
 </p>
 
-## Server
-We made automated files. Had over to the [Release](https://github.com/NotReeceHarris/DataStore3/releases/tag/v1.0.0) files and download either the Linux or Windows and run it.
+### Prerequisites
+* [Python 3](https://www.python.org/downloads/)
+* [git](https://git-scm.com/)
+* [Port Foward Port 80](https://portforward.com/guides.htm)
 
-## Roblox
-### Import Method
-1. go to [https://www.roblox.com/library/7066861755/](https://www.roblox.com/library/7062622838) and click on `Get`
-2. In studio just import the model and move the content into `ServerScriptService`
-3. Enter your details into `Script` which is within the `DataStore3` model
-### Manual Method
-1. [Copy](https://raw.githubusercontent.com/NotReeceHarris/DataStore3/main/roblox/DataStore3Library.lua) and Paste the library code within your `ServerScriptService` as a `ModuleScript` rename the ModuleScript to `DataStore3Libary`
-2. Create a script file and copy paste the following.
-```lua
-local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);
-
-local url = ""       -- Database hostname eg. (IPV4, URL) [DO NOT INCLUDE HTTP:// OR WWW.]
-local apiKey = ""    -- Key used to access database
-local username = ""  -- Database owner username (not roblox username)
-
-local Players = game:GetService("Players")
+# Windows
+0. Install and follow all the setup guides for the Prerequisites
+1. Create a new directory
+2. Open a terminal in that directory (if you are using windows just type cmd in the file explorer)
+> ![ ](https://i.imgur.com/unNoqLu.gif)
+3. Type the following commands
+```bash
+git clone https://github.com/NotReeceHarris/DataStore3.git
 ```
-Fill out the details needed above and continue to write your script below.
+```bash
+cd DataStore3/server
+```
+```bash
+pip install -r requirements.txt --no-warn-script-location
+```
+```bash
+python CreateUser.py
+```
+```bash
+python main.py
+```
+7. Head over to your dashboard, your URL should appear on the screen if not go to your browser and enter your private IP followed by the port you entered. Example 10.0.0.1:80
+# Linux
+Enter the following commands
+```bash
+sudo su
+```
+```bash
+sudo apt-get install git
+```
+```bash
+sudo apt-get install python3
+```
+```bash
+sudo apt-get install python3-pip
+```
+```bash
+git clone https://github.com/NotReeceHarris/DataStore3.git
+```
+```bash
+cd DataStore3/server
+```
+```bash
+pip install -r requirements.txt --no-warn-script-location
+```
+```bash
+clear
+```
+```bash
+python CreateUser.py
+```
+```bash
+tmux
+```
+```bash
+python main.py
+```
+7. Head over to your dashboard, your URL should appear on the screen if not go to your browser and enter your private IP followed by the port you entered. Example 10.0.0.1:80
