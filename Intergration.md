@@ -81,7 +81,7 @@ local Players = game:GetService("Players")
 DataStore3.DeleteColumn("userData", "gems")
 ```
 
-### `DataStore3.CreateColum(TableName, ColumnName, DataType)`
+### `DataStore3.CreateColumn(TableName, ColumnName, DataType)`
 * **arguments** - `TableName`, `ColumnName`
 > `TableName` The table location you want the column to exist. <br>
 > `ColumnName` The name of the column you want to create. <br>
