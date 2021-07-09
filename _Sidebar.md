@@ -19,9 +19,7 @@
 
 * [Introduction](https://github.com/NotReeceHarris/DataStore3/wiki)
 * Installation
-  * [Roblox](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#roblox)
-    * [Import](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#import-method)
-    * [Manual](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#manual-method)
+  * [Roblox](https://github.com/NotReeceHarris/DataStore3/wiki/Roblox-Installation)
   * [Server](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation)
     * [Prerequisites](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#prerequisites)
     * [Manual Setup](https://github.com/NotReeceHarris/DataStore3/wiki/Installation#setup)
