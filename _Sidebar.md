@@ -34,8 +34,6 @@
     * [Not adding parentheses.](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros#not-adding-parentheses)
 * [Example Code](https://github.com/NotReeceHarris/DataStore3/wiki/Examples)
   * [Creating Sql table](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#creating-a-sql-table)
-    * [SQL](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#sql-code)
-    * [Lua](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#lua-code)
   * [Adding players to database](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#adding-player-to-database-on-join)
   * [Saving Player data on leave](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#save-player-data-on-leave)
   * [Auto Saving ever 30 seconds](https://github.com/NotReeceHarris/DataStore3/wiki/Examples#saving-player-data-every-30-seconds)
