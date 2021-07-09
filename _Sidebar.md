@@ -27,7 +27,7 @@
       * [Linux](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#linux)
     * [Auto Setup](https://github.com/NotReeceHarris/DataStore3/releases)
 * [Intergration](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration)
-* [Syntax & Common erros](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros)
+* [Common erros](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros)
   * [SQL](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros#sql-code)
     * [Not adding parentheses.](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros#not-adding-parentheses)
 * [Example Code](https://github.com/NotReeceHarris/DataStore3/wiki/Examples)
