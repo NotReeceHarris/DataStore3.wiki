@@ -39,6 +39,9 @@ sudo su
 sudo apt-get install git
 ```
 ```bash
+sudo apt-get install tmux
+```
+```bash
 sudo apt-get install python3
 ```
 ```bash
