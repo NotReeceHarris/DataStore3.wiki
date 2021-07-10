@@ -59,4 +59,4 @@ tmux
 ```bash
 python main.py
 ```
-7. Head over to your dashboard, your URL should appear on the screen if not go to your browser and enter your private IP followed by the port you entered. Example 10.0.0.1:80
+Head over to your dashboard, your URL should appear on the screen if not go to your browser and enter your private IP followed by the port you entered. Example 10.0.0.1:80
