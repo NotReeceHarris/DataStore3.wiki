@@ -3,6 +3,7 @@
 > Allows you to test your server / credentials status
 ```lua
 local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);  --Imports the DataStore3 library
+
 DataStore3.testConnection()
 ```
 
