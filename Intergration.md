@@ -99,4 +99,53 @@ DataStore3.CreateColumn("userData", "gems", "INT(10)")
 ```
 
 
+### `DataStore3.DeleteColumn(TableName, ColumnName)`
+* **arguments** - `TableName`, `ColumnName`
+> `TableName` The name of the table where the column exists. <br>
+> `ColumnName` The name of the column you want to delete.
+* **Limitations**
+> You can only delete 1 column at a time.
+* **Example**
+> Removes the column called `gems` from the table named `userData`
+```lua
+local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);  --Imports the DataStore3 libary
+
+local Players = game:GetService("Players")
+
+DataStore3.DeleteColumn("userData", "gems")
+```
+
+### `DataStore3.CreateTable(TableName, PrimaryKey, DataType)`
+* **arguments** - `TableName`, `PrimaryKey`, `DataType`
+> `TableName` The table you want to create. <br>
+> `PrimaryKey` The name of the primary key. <br>
+> `DataType` The data type of the primary key. <br>
+* **Limitations**
+> You can only create 1 table and only specify 1 column (Primary key)
+* **Example**
+> Creates a column called `gems` within the table called 'userData' with a `INT(10)` data type
+```lua
+local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);  --Imports the DataStore3 libary
+
+local Players = game:GetService("Players")
+
+DataStore3.DeleteTable("userData")
+```
+
+### `DataStore3.DeleteTable(TableName)`
+* **arguments** - `TableName`
+> `TableName` The table you want to delete.
+* **Limitations**
+> You can only delete one table at a time.
+* **Example**
+> Creates a column called `gems` within the table called 'userData' with a `INT(10)` data type
+```lua
+local DataStore3 = require(game:GetService("ServerScriptService").DataStore3Libary);  --Imports the DataStore3 libary
+
+local Players = game:GetService("Players")
+
+DataStore3.DeleteTable("userData")
+```
+
+
 
