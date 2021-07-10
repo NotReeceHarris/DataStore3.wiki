@@ -26,7 +26,7 @@
   * [Server](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation)
     * [Prerequisites](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#prerequisites)
       * [Manual](https://github.com/NotReeceHarris/DataStore3/wiki/Manual-Setup)
-      * [Auto]()
+      * [Auto](https://github.com/NotReeceHarris/DataStore3/releases/tag/auto)
     * [Auto Setup](https://github.com/NotReeceHarris/DataStore3/releases)
 * [Intergration](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration)
 * [Common errors](https://github.com/NotReeceHarris/DataStore3/wiki/Common-errors)
