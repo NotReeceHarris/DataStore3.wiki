@@ -13,6 +13,8 @@
 
 [![Discord](https://img.shields.io/discord/843306462000185365?color=db2d20&style=flat-square)](https://discord.gg/eNgWyuNKwq)
 [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC6XtKN03AnWbN60ZJ-tQhVw?color=db2d20&style=flat-square)](https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw)
+[![RoloxPlugin](https://img.shields.io/badge/Roblox-Plugin-db2d20?style=flat-square)](https://www.roblox.com/library/7067676132/DataStore3Plugin)
+[![RobloxGroup](https://img.shields.io/badge/Roblox-Group-db2d20?style=flat-square)](https://www.roblox.com/groups/11410536/Techonaut)
 
 ***
 
