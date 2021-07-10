@@ -1,6 +1,6 @@
 ## Video Guide
 <p align="center">
-<a href="https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw"><img src="https://i.imgur.com/jZ3g5Df.jpg" width="500"></a>
+<a href="https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw"><img src="https://i.imgur.com/obQ2ihZ.jpg" width="500"></a>
 </p>
 
 ## Plugin
