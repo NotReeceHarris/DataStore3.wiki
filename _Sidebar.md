@@ -3,18 +3,15 @@
 
 ***
 
-[![Star](https://img.shields.io/github/stars/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/stargazers)
-[![Forks](https://img.shields.io/github/forks/NotReeceHarris/DataStore3?color=db2d20&label=Fork&style=flat-square)](https://github.com/NotReeceHarris/DataStore3/network/members)
-![GitHub issues](https://img.shields.io/github/issues/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)
-![GitHub contributors](https://img.shields.io/github/contributors/NotReeceHarris/DataStore3?color=db2d20&style=flat-square)
+<p align="center">
+<a href="https://github.com/NotReeceHarris/DataStore3/stargazers"><img src="https://img.shields.io/github/stars/NotReeceHarris/DataStore3?color=db2d20&style=flat-square"></a> <a href="https://github.com/NotReeceHarris/DataStore3/network/members"><img src="https://img.shields.io/github/forks/NotReeceHarris/DataStore3?color=db2d20&label=Fork&style=flat-square"></a> <img src="https://img.shields.io/github/issues/NotReeceHarris/DataStore3?color=db2d20&style=flat-square"> <img src="https://img.shields.io/github/issues-pr/NotReeceHarris/DataStore3?color=db2d20&style=flat-square"> <img src="https://img.shields.io/github/contributors/NotReeceHarris/DataStore3?color=db2d20&style=flat-square">
+</p>
 
 ***
 
-[![Discord](https://img.shields.io/discord/843306462000185365?color=db2d20&style=flat-square)](https://discord.gg/eNgWyuNKwq)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC6XtKN03AnWbN60ZJ-tQhVw?color=db2d20&style=flat-square)](https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw)
-[![RoloxPlugin](https://img.shields.io/badge/Roblox-Plugin-db2d20?style=flat-square)](https://www.roblox.com/library/7067676132/DataStore3Plugin)
-[![RobloxGroup](https://img.shields.io/badge/Roblox-Group-db2d20?style=flat-square)](https://www.roblox.com/groups/11410536/Techonaut)
+<p align="center">
+<a href="https://discord.gg/eNgWyuNKwq"><img src="https://img.shields.io/discord/843306462000185365?color=db2d20&style=flat-square"></a> <a href="https://www.youtube.com/channel/UC6XtKN03AnWbN60ZJ-tQhVw"><img src="https://img.shields.io/youtube/channel/subscribers/UC6XtKN03AnWbN60ZJ-tQhVw?color=db2d20&style=flat-square"></a> <a href="https://www.roblox.com/library/7067676132/DataStore3Plugin"><img src="https://img.shields.io/badge/Roblox-Plugin-db2d20?style=flat-square"></a> <a href="https://www.roblox.com/groups/11410536/Techonaut"><img src="https://img.shields.io/badge/Roblox-Group-db2d20?style=flat-square"></a>
+</p>
 
 ***
 
