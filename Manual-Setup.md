@@ -1,7 +1,7 @@
 
 # Windows
 0. Install and follow all the setup guides for the Prerequisites
-1. Create a new directory
+1. Create a new folder
 2. Open a terminal in that directory (if you are using windows just type cmd in the file explorer)
 > ![ ](https://i.imgur.com/unNoqLu.gif)
 3. Type the following commands
