@@ -14,8 +14,6 @@ gold ='"..goldValue.."' # See how I put ' before " and after the concatenate I p
 ```sql
 UPDATE userData SET gold ='10' WHERE userId = '2685277144';
 ```
-
-***
 ❌
 ```python
 gold ="..goldValue.." # But if I didn't add ' before " and add ' after " the SQL would see this and through an error
