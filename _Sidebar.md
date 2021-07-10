@@ -20,6 +20,7 @@
 
 
 * [Introduction](https://github.com/NotReeceHarris/DataStore3/wiki)
+* [Syntax](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax)
 * Installation
   * [Roblox](https://github.com/NotReeceHarris/DataStore3/wiki/Roblox-Installation)
   * [Server](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation)
@@ -28,9 +29,8 @@
       * [Windows](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#windows)
       * [Linux](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#linux)
     * [Auto Setup](https://github.com/NotReeceHarris/DataStore3/releases)
-* [Intergration & Syntax](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration)
+* [Intergration](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration)
     * [Intergration Setup](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration#setting-up-the-library-file)
-    * [Syntax](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration#syntax)
 * [Common erros](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros)
   * [SQL](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros#sql-code)
     * [Not adding parentheses.](https://github.com/NotReeceHarris/DataStore3/wiki/Syntax-&-Common-erros#not-adding-parentheses)
