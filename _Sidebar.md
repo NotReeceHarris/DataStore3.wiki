@@ -25,7 +25,7 @@
   * [Roblox](https://github.com/NotReeceHarris/DataStore3/wiki/Roblox-Installation)
   * [Server](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation)
     * [Prerequisites](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#prerequisites)
-      * [Manual]()
+      * [Manual](https://github.com/NotReeceHarris/DataStore3/wiki/Manual-Setup)
       * [Auto]()
     * [Auto Setup](https://github.com/NotReeceHarris/DataStore3/releases)
 * [Intergration](https://github.com/NotReeceHarris/DataStore3/wiki/Intergration)
