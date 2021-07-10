@@ -1,8 +1,8 @@
 
 # Windows
-0. Install and follow all the setup guides for the Prerequisites
+0. Install and follow all the setup guides for the [Prerequisites](https://github.com/NotReeceHarris/DataStore3/wiki/Server-Installation#prerequisites)
 1. Create a new folder
-2. Open a terminal in that directory (if you are using windows just type `cmd` in the file explorer)
+2. Open a command prompt in that directory (if you are using windows just type `cmd` in the file explorer)
 > ![ ](https://i.imgur.com/unNoqLu.gif)
 3. Type the following commands
 ```bash
